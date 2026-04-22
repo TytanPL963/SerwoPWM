@@ -14,5 +14,4 @@ void loop() {
   wartosc = analogRead(potencjometr);   
   kat = map(wartosc, 0, 1023, 0, 180);  
   Serwo.write(kat); 
-  delay(5);
 }
